@@ -1,0 +1,15 @@
+{
+  "name": "BydControl",
+  "version": "1.0.0",
+  "description": "Non-blocking Arduino library for BYD Legacy and DK BLE vehicle control on Arduino-ESP32 4.0.0.",
+  "keywords": ["byd", "ble", "vehicle", "control", "arduino-esp32"],
+  "authors": [
+    {
+      "name": "Ling-G",
+      "maintainer": true
+    }
+  ],
+  "license": "LicenseRef-MITNC-1.0",
+  "frameworks": "arduino",
+  "platforms": "espressif32"
+}
